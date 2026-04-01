@@ -1,0 +1,3 @@
+# requirements.txt
+# Pas de dépendances externes nécessaires
+# Tkinter est inclus avec Python
